@@ -27,8 +27,4 @@ model against its different complexity or order.
 8) Please attach your code in python as a separate file. Make sure the code has reasonable amount
 of commenting
 
-Still need clarification on: team roles (available options), written report format (pres + report OR pres only)
-
-Next meeting: TBD
-
-*This README page will be updated weekly; any member is able to update as needed.
+AI use: The team used Claude (Anthropic) and ChatGPT (OpenAI) to help debug and edit code, review model setups for errors, and refine slide wording. All training, testing and results were run and verified by the team on our shared subject split.
